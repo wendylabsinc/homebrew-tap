@@ -4,7 +4,7 @@ class Wendy < Formula
 
   bottle do
     root_url "https://github.com/wendylabsinc/homebrew-tap/releases/download/wendy-2026.11.30-181953"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "f9f2899f8312fdad87b3aa930f1d4ccb120df986d7969f488931f1056897296c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "ae69e5290c7faf587197e0d06e5ada522724ba5e137d91355604c36ccef63b7e"
   end
 
   # Use pre-built binaries for all platforms
