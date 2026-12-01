@@ -3,22 +3,22 @@ class WendyNightly < Formula
   homepage "https://github.com/wendylabsinc/wendy-agent"
 
   bottle do
-    root_url "https://github.com/wendylabsinc/homebrew-tap/releases/download/wendy-nightly-2026.11.30-182020"
+    root_url "https://github.com/wendylabsinc/homebrew-tap/releases/download/wendy-nightly-2026.12.01-162223"
     sha256 cellar: :any_skip_relocation, arm64_tahoe: "fcc61a3b5fe8f279a3e40417f9b3da36940c1276ff8509ca6868433c8091e314"
   end
 
   # Use pre-built binaries for all platforms
   if OS.mac?
     # macOS ARM64 only (signed and notarized)
-    url "https://github.com/wendylabsinc/wendy-agent/releases/download/2026.11.30-182020/wendy-cli-darwin-arm64-2026.11.30-182020.tar.gz"
-    sha256 "3855ed6273331e682c0b0ff2165fcc575299f2d6dbfafddc709b48a5f9a0ae39"
+    url "https://github.com/wendylabsinc/wendy-agent/releases/download/2026.12.01-162223/wendy-cli-darwin-arm64-2026.12.01-162223.tar.gz"
+    sha256 "eef0ba707036c0ecd408a5158104c63ae9dba98e66cea2cd07f20a5d3fcbca9d"
   elsif OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/wendylabsinc/wendy-agent/releases/download/2026.11.30-182020/wendy-cli-linux-arm64-2026.11.30-182020.tar.gz"
-      sha256 "4518fce532a69d7d3c659c96d3636729d3f0bc585fd4f0aba5fad0032d175121"
+      url "https://github.com/wendylabsinc/wendy-agent/releases/download/2026.12.01-162223/wendy-cli-linux-arm64-2026.12.01-162223.tar.gz"
+      sha256 "8f856b2d8768070b1b322e6562f7d6e0d15877911b7f31fbd2f896d62758c383"
     else
-      url "https://github.com/wendylabsinc/wendy-agent/releases/download/2026.11.30-182020/wendy-cli-linux-amd64-2026.11.30-182020.tar.gz"
-      sha256 "eabd7840befb10de2d85b5cb467f0a11346a04ed14ab4f7a9201a4a1d1eb5a3f"
+      url "https://github.com/wendylabsinc/wendy-agent/releases/download/2026.12.01-162223/wendy-cli-linux-amd64-2026.12.01-162223.tar.gz"
+      sha256 "8715986ac85d8f39ad4db9cde694124143f2c7bff8d66a452f455926b4647c7e"
     end
   end
 
