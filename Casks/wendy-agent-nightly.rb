@@ -1,6 +1,6 @@
 cask "wendy-agent-nightly" do
-  version "2026.12.07-145604"
-  sha256 "248159667c2b878f9de1aa5a4abd6a9ee41094a4a477f74eb938cc127bfe6998"
+  version "2026.12.07-165023"
+  sha256 "91444668ae47220d838af1a9d4da6167a23501d39210f357ed1979e28926134e"
 
   url "https://github.com/wendylabsinc/wendy-agent/releases/download/#{version}/wendy-agent-macos-arm64-#{version}.zip"
   name "Wendy Agent"
