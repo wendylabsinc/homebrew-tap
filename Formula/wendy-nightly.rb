@@ -4,7 +4,7 @@ class WendyNightly < Formula
 
   bottle do
     root_url "https://github.com/wendylabsinc/homebrew-tap/releases/download/wendy-nightly-2026.12.21-212449"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "4b5edcdd1b5f350a822e3f6f2ef388d5bbb0f5549e2c51c1b4d268c578813706"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "10d41f35780fbecf07f7679d4635ff47263eee2161236a2e0824a3af54705498"
   end
 
   # Use pre-built binaries for all platforms
